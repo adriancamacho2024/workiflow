@@ -1,0 +1,257 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta
+    name="description"
+    content="WorkflowX automatiza tareas administrativas y marketing en clínicas dentales, ahorrando tiempo y mejorando la rentabilidad."
+  />
+  <title>WorkflowX | Automatización Inteligente para Clínicas Dentales</title>
+  <link rel="icon" href="./favicon.ico" type="image/x-icon" />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap"
+    rel="stylesheet"
+  />
+
+  <style>
+    :root {
+      --color-fondo-principal: #181a1f;
+      --color-texto-claro: #f5f5f5;
+      --color-acento-morado: #8a2be2;
+      --color-acento-azul: #007bff;
+      --color-subtitulo: #cccccc;
+      --color-card-bg: #23262c;
+      --color-borde-suave: #35383e;
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: "Poppins", sans-serif;
+      background-color: var(--color-fondo-principal);
+      color: var(--color-texto-claro);
+      margin: 0;
+      padding: 0;
+      line-height: 1.6;
+      display: flex;
+      justify-content: center;
+      align-items: flex-start;
+      min-height: 100vh;
+    }
+
+    main.container {
+      max-width: 900px;
+      width: 90%;
+      margin: 50px auto;
+      padding: 40px;
+      background: linear-gradient(145deg, #1b1e23, #1d2026);
+      border-radius: 16px;
+      box-shadow: 0 8px 24px rgba(0, 0, 0, 0.4);
+    }
+
+    header {
+      padding-bottom: 30px;
+      text-align: center;
+    }
+
+    .logo-text-title {
+      font-size: 2.4em;
+      font-weight: 700;
+      color: var(--color-acento-morado);
+      letter-spacing: 1px;
+    }
+
+    h1 {
+      font-size: 1.8em;
+      font-weight: 600;
+      line-height: 1.3;
+      color: var(--color-texto-claro);
+      margin: 15px 0 25px;
+    }
+
+    .cta-header {
+      display: inline-block;
+      background-color: var(--color-acento-azul);
+      color: white;
+      padding: 12px 25px;
+      border-radius: 8px;
+      text-decoration: none;
+      font-weight: 600;
+      font-size: 1em;
+      transition: all 0.3s ease;
+    }
+    .cta-header:hover {
+      background-color: #005fd8;
+      transform: translateY(-2px);
+    }
+
+    .section-title {
+      font-size: 1.5em;
+      font-weight: 600;
+      margin-bottom: 25px;
+      margin-top: 40px;
+      border-top: 1px solid var(--color-borde-suave);
+      padding-top: 25px;
+      color: var(--color-texto-claro);
+    }
+
+    .desafios-grid,
+    .soluciones-grid {
+      display: grid;
+      gap: 20px;
+    }
+
+    .desafios-grid {
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      margin-bottom: 40px;
+    }
+
+    .desafio-card,
+    .solucion-card {
+      background-color: var(--color-card-bg);
+      padding: 20px;
+      border-radius: 10px;
+      border: 1px solid var(--color-borde-suave);
+      transition: all 0.25s ease;
+    }
+
+    .desafio-card:hover,
+    .solucion-card:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 6px 18px rgba(0, 0, 0, 0.35);
+    }
+
+    .desafio-card h3 {
+      font-size: 1.1em;
+      font-weight: 600;
+      color: var(--color-acento-morado);
+      margin: 0 0 8px 0;
+      display: flex;
+      align-items: center;
+    }
+
+    .desafio-card p {
+      font-size: 0.9em;
+      color: var(--color-subtitulo);
+    }
+
+    .soluciones-grid {
+      grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+      text-align: center;
+    }
+
+    .solucion-card h4 {
+      font-size: 1em;
+      font-weight: 600;
+      color: var(--color-acento-azul);
+      margin-top: 10px;
+    }
+
+    .footer-text {
+      text-align: center;
+      font-size: 1em;
+      color: var(--color-subtitulo);
+      margin: 40px 0 20px;
+    }
+
+    .cta-footer {
+      display: block;
+      background-color: var(--color-acento-morado);
+      color: white;
+      padding: 15px 20px;
+      border-radius: 8px;
+      text-decoration: none;
+      font-weight: 600;
+      font-size: 1.1em;
+      text-align: center;
+      margin: 0 auto 20px;
+      max-width: 280px;
+      transition: all 0.3s ease;
+    }
+    .cta-footer:hover {
+      background-color: #7216c5;
+      transform: translateY(-3px);
+    }
+
+    .footer-links {
+      display: flex;
+      justify-content: center;
+      flex-wrap: wrap;
+      gap: 15px;
+      font-size: 0.85em;
+      color: var(--color-subtitulo);
+    }
+
+    .footer-links a {
+      color: var(--color-subtitulo);
+      text-decoration: none;
+      transition: color 0.3s;
+    }
+    .footer-links a:hover {
+      color: var(--color-acento-azul);
+    }
+  </style>
+</head>
+
+<body>
+  <main class="container">
+    <header>
+      <span class="logo-text-title">WorkflowX</span>
+      <h1>Automatización Inteligente para Clínicas Dentales</h1>
+      <a href="mailto:contacto@workflowx.online" class="cta-header">Solicita tu demo gratuita</a>
+    </header>
+
+    <section>
+      <h2 class="section-title">Los Desafíos de la Gestión Dental</h2>
+      <div class="desafios-grid">
+        <div class="desafio-card">
+          <h3>Altos Índices de No-Show</h3>
+          <p>Pérdida de ingresos por citas olvidadas o no confirmadas, impactando la rentabilidad.</p>
+        </div>
+        <div class="desafio-card">
+          <h3>Sobrecarga Administrativa</h3>
+          <p>Su equipo pasa horas en tareas repetitivas en lugar de la atención al paciente.</p>
+        </div>
+        <div class="desafio-card">
+          <h3>Conversión de Leads Ineficiente</h3>
+          <p>Dificultad para convertir consultas web y llamadas en pacientes agendados y leales.</p>
+        </div>
+        <div class="desafio-card">
+          <h3>Reputación Online Subexplotada</h3>
+          <p>No capitalizar automáticamente los testimonios positivos para atraer a nuevos pacientes.</p>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <h2 class="section-title">Soluciones de Automatización WorkflowX</h2>
+      <div class="soluciones-grid">
+        <div class="solucion-card">
+          <h4>Gestión Inteligente de Citas</h4>
+        </div>
+        <div class="solucion-card">
+          <h4>Asistente Virtual 24/7</h4>
+        </div>
+        <div class="solucion-card">
+          <h4>Marketing y Seguimiento Automatizado</h4>
+        </div>
+        <div class="solucion-card">
+          <h4>Sistema de Reseñas Proactivo</h4>
+        </div>
+      </div>
+    </section>
+
+    <p class="footer-text">Soluciones a medida con un ROI claro y medible desde el primer mes.</p>
+    <a href="mailto:contacto@workflowx.online" class="cta-footer">Agenda tu demostración</a>
+
+    <div class="footer-links">
+      <a href="#">Política de Privacidad</a>
+      <a href="mailto:contacto@workflowx.online">Contáctanos</a>
+      <a href="tel:+523318947069">+52 33 1894 7069</a>
+    </div>
+  </main>
+</body>
+</html>
